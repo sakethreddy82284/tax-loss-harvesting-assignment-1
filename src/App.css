@@ -1,0 +1,10 @@
+.card {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  padding: 16px;
+  border-radius: 16px;
+  width: 300px;
+  margin: 100px auto;
+  text-align: center;
+}

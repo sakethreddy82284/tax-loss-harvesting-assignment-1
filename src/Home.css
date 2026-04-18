@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: white; /* Desktop default */
+  color: #1b1e25;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #0f1629;
+}
+
+.main-content {
+  flex: 1;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 10px 24px;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  color: white;
+  margin-bottom: 8px;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  line-height: 1.4;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+   /* Hidden on desktop according to image 1 */
+}
+
+.how-it-works {
+  color: #4da3ff;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-color: #0b0e14;
+    color: white;
+  }
+  
+  .main-content {
+    padding: 24px 16px;
+  }
+  
+  .page-header {
+    flex-direction: row;
+    align-items: baseline;
+    margin-bottom: 16px;
+  }
+  
+  .page-title {
+    display: block;
+    color: white;
+    font-size: 20px;
+  }
+}
+
+/* HEADER */
+
+/* WRAPPER (VERY IMPORTANT) */
+.how-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+/* LINK */
+.how-it-works {
+  color: #3b82f6;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* TOOLTIP */
+.tooltip {
+  position: absolute;
+  top: 28px;
+  left: 0;
+
+  width: 260px;
+  padding: 10px;
+
+  background: white;
+  color: black;
+  font-size: 12px;
+
+  border-radius: 8px;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.2);
+
+  /* 🔥 KEY PART */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-5px);
+  transition: all 0.2s ease;
+
+  z-index: 999;
+}
+
+/* ✅ SHOW ONLY WHEN HOVER ON TEXT */
+.how-wrapper:hover .tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* ARROW */
+.tooltip::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 40px;
+
+  width: 12px;
+  height: 12px;
+  background: white;
+  transform: rotate(45deg);
+}

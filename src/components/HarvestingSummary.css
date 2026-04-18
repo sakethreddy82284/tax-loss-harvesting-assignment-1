@@ -1,0 +1,102 @@
+.harvesting-summary-container {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.summary-card {
+  flex: 1;
+  border-radius: 8px;
+  padding: 24px;
+  color: white;
+}
+
+.pre-harvesting {
+  background-color: #1b1e25; /* dark grey background */
+}
+
+.after-harvesting {
+  background-color: #1a73e8; /* bright blue background */
+}
+
+.card-title {
+  margin: 0 0 24px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.card-table {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.table-header, .table-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  align-items: center;
+}
+
+.col-title {
+  text-align: right;
+  font-size: 13px;
+  color: #a0aec0;
+  font-weight: 500;
+}
+
+.after-harvesting .col-title {
+  color: #e2e8f0; /* lighter color for blue background */
+}
+
+.row-label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.val {
+  text-align: right;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.footer-label {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.footer-value {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.after-footer {
+  margin-bottom: 16px;
+}
+
+.save-upto {
+  font-size: 14px;
+  font-weight: 400;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.save-upto strong {
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .harvesting-summary-container {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
